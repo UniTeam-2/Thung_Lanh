@@ -1,0 +1,18 @@
+{
+  "name": "@thung-lanh/simulator",
+  "version": "1.0.0",
+  "description": "ColdBox IoT Digital Twin & Fault-Injection Simulator (ESP32-S3 N16R8 Twin for Group 32)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "standalone": "node src/index.js --embed-broker",
+    "warp5": "node src/index.js --embed-broker --time-warp=5",
+    "test": "node --test test/simulator.test.js"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "mqtt": "^5.10.4",
+    "qrcode": "^1.5.4"
+  }
+}

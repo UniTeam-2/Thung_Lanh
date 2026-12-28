@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module fritzingVersion="0.9.5d.2020-02-07.CD-548-0-3d61c58" icon="Custom1.png">
+    <title>DoAn1</title>
+    <instances>
+        <instance moduleIdRef="DIYables-Button-Module-Black_1" modelIndex="85493550" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/DIYables-Button-Module-Black_1.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="DIYables-Door-Sensor_1" modelIndex="85493555" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/DIYables-Door-Sensor_1.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="prefix0000_bb293675494ba6c02349cfc54c01703a_2" modelIndex="85493560" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/prefix0000_bb293675494ba6c02349cfc54c01703a_1.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="ESP32-S3-devkit-1_1" modelIndex="85493565" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/ESP32-S3-devkit-1_1.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="fan_Ventilador_8d9c1b834fb87e9bd979cc237f408b44_4" modelIndex="85493570" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/fan_Ventilador_8d9c1b834fb87e9bd979cc237f408b44_4.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="GY-SHT30_29995a4b642655a3a2c1ebb389d9c66a_5" modelIndex="85493575" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/GY-SHT30_29995a4b642655a3a2c1ebb389d9c66a_5.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="prefix0000_6a9bb6294c54b4316fc078f8517bbeef_7" modelIndex="85493580" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/prefix0000_6a9bb6294c54b4316fc078f8517bbeef_7.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="seeed-grove-atomizer-v1-0_1" modelIndex="85493585" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/seeed-grove-atomizer-v1-0_1.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="DIYables-BTS7960-Motor-Driver_1" modelIndex="85493590" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/DIYables-BTS7960-Motor-Driver_1.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="mini560-buck-dc-dc-converter" modelIndex="85493592" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/mini560-buck-dc-dc-converter.fzp">
+            <views/>
+        </instance>
+        <instance moduleIdRef="2.2_320x240_TFT_ILI9341_with_SD__e4b1cad8015b367380e323bd1f182896_7" modelIndex="85493985" path="C:/Users/DuyTruong/OneDrive/Linh tinh/Documents/Fritzing/parts/user/2.2_320x240_TFT_ILI9341_with_SD__e4b1cad8015b367380e323bd1f182896_7.fzp">
+            <views/>
+        </instance>
+    </instances>
+</module>
