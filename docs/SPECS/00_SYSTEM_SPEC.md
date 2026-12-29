@@ -5,7 +5,8 @@
 - **Đề tài:** Thiết kế mô hình thùng lạnh giám sát và ổn định nhiệt độ, độ ẩm ứng dụng công nghệ IoT (Nhóm 32 — Đồ án 1).
 - **Nền tảng mục tiêu:** `ESP32-S3-DevKitC-1 N16R8` (`16MB Flash`, `8MB OPI PSRAM`) + `MQTT` + `Web Dashboard / QR GPS` + `Blockchain Testnet`.
 - **Tài liệu gốc tham chiếu:**
-  - Đề cương tổng quan: [DE_CUONG_Y_TUONG_DO_AN_1.md](../DE_CUONG_Y_TUONG_DO_AN_1.md)
+  - Nguyên lý hoạt động & phiếu yêu cầu: [NGUYEN_LY_HOAT_DONG.md](../NGUYEN_LY_HOAT_DONG.md)
+  - Lưu ý chờ đồng bộ đặc tả (`NOTICE`): [NOTICE/README.md](../../NOTICE/README.md)
   - Bảng phân công chân GPIO & 12 module phần cứng: [firmware/modules/README.md](../../firmware/modules/README.md)
 
 ---
@@ -30,7 +31,8 @@ docs/SPECS/
     ├── 01_FIRMWARE_CONTEXT.md
     ├── 02_MQTT_SCHEMA_AND_HASH.md
     ├── 03_SIMULATOR_CONTRACT.md
-    └── 04_APP_WEB_CONTRACT.md
+    ├── 04_APP_WEB_CONTRACT.md
+    └── 05_APP_SETUP_AND_FLUTTER_CONTEXT.md
 ```
 
 > **Nguyên tắc chống lệch chuẩn:** Mọi hằng số, enum, đơn vị đo và ngưỡng an toàn cốt lõi **chỉ định nghĩa tại file Mẹ này**. Các đặc tả con trong `specs for human/` và `specs for AI/` chỉ tham chiếu lại và mở rộng chi tiết theo đúng hợp đồng giao tiếp.

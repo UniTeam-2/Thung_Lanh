@@ -5,17 +5,15 @@
 
 ---
 
-## 1. Danh sách thành viên & gán vai trò
+## 1. Danh sách thành viên, vai trò & nhánh Git
 
-*(Nhóm trưởng điền mã vai trò `[1]`–`[5]` sau khi thống nhất với nhóm)*
-
-| STT | Họ và tên | Chức vụ | MSSV | Vai trò phụ trách |
-| :-: | :--- | :--- | :---: | :--- |
-| 1 | **Trương Tấn Duy** | Nhóm trưởng | `068206007957` | `[...]` |
-| 2 | **Võ Thanh Thư** | Nhóm phó | `068306004050` | `[...]` |
-| 3 | **Trần Trọng Nhân** | Thành viên | `083205009409` | `[...]` |
-| 4 | **Cao Minh Thiện** | Thành viên | `056205006141` | `[...]` |
-| 5 | **Lê Quý Thiện** | Thành viên | `072206010230` | `[...]` |
+| STT | Họ và tên | Chức vụ | MSSV | Vai trò phụ trách | Nhánh Git (`branch`) |
+| :-: | :--- | :--- | :---: | :--- | :---: |
+| 1 | **Trương Tấn Duy** | Nhóm trưởng | `068206007957` | **`[2]` Điện tử, Mạch công suất & PCB** | `hardware` |
+| 2 | **Võ Thanh Thư** | Nhóm phó | `068306004050` | **`[5]` Frontend Web/Mobile + QA & Báo cáo** | `frontend` |
+| 3 | **Trần Trọng Nhân** | Thành viên | `083205009409` | **`[4]` Backend, Blockchain & Dữ liệu** | `backend` |
+| 4 | **Cao Minh Thiện** | Thành viên | `056205006141` | **`[1]` Cơ khí & Nhiệt – Động lực** | `mechanical` |
+| 5 | **Lê Quý Thiện** | Thành viên | `072206010230` | **`[3]` Lập trình Nhúng (`ESP32-S3 N16R8`)** | `firmware` |
 
 ---
 

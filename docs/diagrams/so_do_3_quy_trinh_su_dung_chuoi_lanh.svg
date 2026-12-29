@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="710" viewBox="0 0 1280 710">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect x="35" y="32" width="1210" height="168" fill="#FAFAFA" stroke="#333333" stroke-width="1.4" stroke-dasharray="8,5"/>
+  <rect x="236.75" y="21.75" width="206.5" height="20.5" fill="#FFFFFF"/>
+  <text x="244.75" y="35.775" font-family="Times New Roman, serif" font-size="15" font-weight="bold" fill="#000000">Tầng 1 : Thao tác người dùng</text>
+  <rect x="35" y="228" width="1210" height="180" fill="#FAFAFA" stroke="#333333" stroke-width="1.4" stroke-dasharray="8,5"/>
+  <rect x="229.75" y="217.5" width="220.5" height="21.0" fill="#FFFFFF"/>
+  <text x="237.75" y="231.95" font-family="Times New Roman, serif" font-size="15" font-weight="bold" fill="#000000">Tầng 2 : Xử lý tự động hệ thống</text>
+  <rect x="35" y="438" width="1210" height="150" fill="#FAFAFA" stroke="#333333" stroke-width="1.4" stroke-dasharray="8,5"/>
+  <rect x="197.25" y="427.5" width="285.5" height="21.0" fill="#FFFFFF"/>
+  <text x="205.25" y="441.95" font-family="Times New Roman, serif" font-size="15" font-weight="bold" fill="#000000">Tầng 3 : Đầu ra &amp; Bằng chứng chuỗi lạnh</text>
+  <rect x="65" y="58" width="250" height="122" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="190.0" y="93.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">1. Chuẩn bị &amp; Cài đặt</text>
+  <text x="190.0" y="116.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Cấp nguồn 12V, đặt T_set,</text>
+  <text x="190.0" y="137.5" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">RH_set và chọn chế độ</text>
+  <text x="190.0" y="157.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="italic" fill="#000000">(4 nút nhấn hoặc Web)</text>
+  <rect x="65" y="255" width="250" height="135" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="190.0" y="296.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">Làm lạnh sơ bộ (Pre-cool)</text>
+  <text x="190.0" y="317.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Kiểm tra cảm biến, kéo nhiệt</text>
+  <text x="190.0" y="338.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">buồng rỗng về ngưỡng đặt,</text>
+  <text x="190.0" y="359.5" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">khởi tạo chuỗi băm SHA-256</text>
+  <rect x="65" y="466" width="250" height="104" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="190.0" y="504.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="17" font-weight="bold" font-style="normal" fill="#000000">Buồng lạnh sẵn sàng</text>
+  <text x="190.0" y="525.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">Đạt ngưỡng nhiệt – ẩm ổn định,</text>
+  <text x="190.0" y="544.4" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">đèn xanh NORMAL_CONTROL</text>
+  <polyline points="190.0,187.0 190.0,248.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="190.0,255.0 184.5,245.0 195.5,245.0" fill="#000000"/>
+  <polygon points="190.0,180.0 195.5,190.0 184.5,190.0" fill="#000000"/>
+  <polyline points="190.0,390.0 190.0,459.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="190.0,466.0 184.5,456.0 195.5,456.0" fill="#000000"/>
+  <polyline points="315.0,119.0 358.0,119.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="365.0,119.0 355.0,124.5 355.0,113.5" fill="#000000"/>
+  <polyline points="315.0,322.5 358.0,322.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="365.0,322.5 355.0,328.0 355.0,317.0" fill="#000000"/>
+  <rect x="365" y="58" width="250" height="122" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="490.0" y="93.7" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">2. Đóng gói &amp; Xuất kho</text>
+  <text x="490.0" y="115.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Xếp vắc-xin vào buồng lạnh,</text>
+  <text x="490.0" y="137.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">đóng kín nắp thùng, quét</text>
+  <text x="490.0" y="157.6" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="italic" fill="#000000">QR bàn giao xuất kho</text>
+  <rect x="365" y="255" width="250" height="135" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="490.0" y="296.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">Khóa trạng thái bàn giao</text>
+  <text x="490.0" y="318.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Giám sát công tắc từ MC-38,</text>
+  <text x="490.0" y="339.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">ghi nhận tọa độ GPS gốc,</text>
+  <text x="490.0" y="358.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">neo lô Tip Hash lên Testnet</text>
+  <rect x="365" y="466" width="250" height="104" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="490.0" y="503.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="17" font-weight="bold" font-style="normal" fill="#000000">Biên bản xuất kho số</text>
+  <text x="490.0" y="521.7" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">Mã QR xác thực seq #1..k,</text>
+  <text x="490.0" y="542.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">điểm ghim GPS đầu tiên</text>
+  <polyline points="490.0,187.0 490.0,248.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="490.0,255.0 484.5,245.0 495.5,245.0" fill="#000000"/>
+  <polygon points="490.0,180.0 495.5,190.0 484.5,190.0" fill="#000000"/>
+  <polyline points="490.0,390.0 490.0,459.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="490.0,466.0 484.5,456.0 495.5,456.0" fill="#000000"/>
+  <polyline points="615.0,119.0 658.0,119.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="665.0,119.0 655.0,124.5 655.0,113.5" fill="#000000"/>
+  <polyline points="615.0,322.5 658.0,322.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="665.0,322.5 655.0,328.0 655.0,317.0" fill="#000000"/>
+  <rect x="665" y="58" width="250" height="122" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="790.0" y="93.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">3. Vận chuyển thực địa</text>
+  <text x="790.0" y="116.0" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Di chuyển chặng, nghe còi</text>
+  <text x="790.0" y="137.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">cảnh báo tại chỗ, quét QR</text>
+  <text x="790.0" y="157.7" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="italic" fill="#000000">cập nhật GPS trung chuyển</text>
+  <rect x="665" y="255" width="250" height="135" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="790.0" y="296.6" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">Ổn định &amp; Tự hành chịu lỗi</text>
+  <text x="790.0" y="318.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Điều khiển Hysteresis / PID;</text>
+  <text x="790.0" y="340.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">mất 12V -&gt; chuyển UPS IP5306;</text>
+  <text x="790.0" y="361.8" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">mất mạng -&gt; lưu đệm LittleFS</text>
+  <rect x="665" y="466" width="250" height="104" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="790.0" y="502.6" text-anchor="middle" font-family="Times New Roman, serif" font-size="17" font-weight="bold" font-style="normal" fill="#000000">Chuỗi dữ liệu không đứt gãy</text>
+  <text x="790.0" y="523.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">0% mất mẫu khi rớt mạng/điện,</text>
+  <text x="790.0" y="544.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">ghi vết mọi lần mở nắp thùng</text>
+  <polyline points="790.0,187.0 790.0,248.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="790.0,255.0 784.5,245.0 795.5,245.0" fill="#000000"/>
+  <polygon points="790.0,180.0 795.5,190.0 784.5,190.0" fill="#000000"/>
+  <polyline points="790.0,390.0 790.0,459.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="790.0,466.0 784.5,456.0 795.5,456.0" fill="#000000"/>
+  <polyline points="915.0,119.0 958.0,119.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="965.0,119.0 955.0,124.5 955.0,113.5" fill="#000000"/>
+  <polyline points="915.0,322.5 958.0,322.5" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="965.0,322.5 955.0,328.0 955.0,317.0" fill="#000000"/>
+  <rect x="965" y="58" width="250" height="122" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="1090.0" y="95.7" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">4. Nhận hàng &amp; Kiểm định</text>
+  <text x="1090.0" y="115.3" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Người nhận quét QR trên TFT,</text>
+  <text x="1090.0" y="135.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">xem hành trình, bấm Xác thực</text>
+  <text x="1090.0" y="156.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="italic" fill="#000000">Blockchain &amp; xuất file CSV</text>
+  <rect x="965" y="255" width="250" height="135" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="1090.0" y="299.5" text-anchor="middle" font-family="Times New Roman, serif" font-size="18" font-weight="bold" font-style="normal" fill="#000000">Đối chiếu toàn vẹn 3 tầng</text>
+  <text x="1090.0" y="321.5" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">Đồng bộ bù log offline, kiểm</text>
+  <text x="1090.0" y="340.6" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">tra liên tục seq + tính lại Hash</text>
+  <text x="1090.0" y="359.1" text-anchor="middle" font-family="Times New Roman, serif" font-size="15" font-weight="normal" font-style="normal" fill="#000000">+ đối chiếu Smart Contract</text>
+  <rect x="965" y="466" width="250" height="104" fill="#FFFFFF" stroke="#000000" stroke-width="2.0"/>
+  <text x="1090.0" y="505.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="17" font-weight="bold" font-style="normal" fill="#000000">Quyết định nghiệm thu</text>
+  <text x="1090.0" y="524.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">Hợp lệ (VALID) / Phát hiện sửa</text>
+  <text x="1090.0" y="542.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="14" font-weight="normal" font-style="normal" fill="#000000">dữ liệu (TAMPERED tại seq #X)</text>
+  <polyline points="1090.0,187.0 1090.0,248.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="1090.0,255.0 1084.5,245.0 1095.5,245.0" fill="#000000"/>
+  <polygon points="1090.0,180.0 1095.5,190.0 1084.5,190.0" fill="#000000"/>
+  <polyline points="1090.0,390.0 1090.0,459.0" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/>
+  <polygon points="1090.0,466.0 1084.5,456.0 1095.5,456.0" fill="#000000"/>
+  <text x="640.0" y="658.9" text-anchor="middle" font-family="Times New Roman, serif" font-size="21" font-style="italic" fill="#000000">Hình 1.3 : Sơ đồ khối quy trình vận hành và sử dụng thùng lạnh theo hành trình chuỗi lạnh.</text>
+</svg>

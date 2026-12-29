@@ -1,0 +1,1457 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infographic Quy Trình Vận Hành Thùng Lạnh Thông Minh BOX_N32_01</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F0F7FA;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --surface-tint: #ECFEFF;
+      --border: #CBD5E1;
+      --border-soft: #E2E8F0;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --navy: #164E63;
+      --navy-dark: #0F3446;
+      --primary: #0284C7;
+      --primary-soft: #E0F2FE;
+      --cyan: #0891B2;
+      --green: #059669;
+      --green-text: #065F46;
+      --green-soft: #ECFDF5;
+      --amber: #D97706;
+      --amber-text: #92400E;
+      --amber-soft: #FFFBEB;
+      --red: #DC2626;
+      --red-text: #991B1B;
+      --red-soft: #FEF2F2;
+      --indigo: #4F46E5;
+      --indigo-soft: #EEF2FF;
+      --shadow: 0 2px 6px rgba(15, 23, 42, 0.05), 0 10px 26px rgba(15, 23, 42, 0.05);
+      --radius: 16px;
+      --font: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #08111D;
+      --surface: #0F1B2D;
+      --surface-alt: #16263D;
+      --surface-tint: #132A3E;
+      --border: #2B425E;
+      --border-soft: #1E324B;
+      --text: #F1F5F9;
+      --text-muted: #94A3B8;
+      --navy: #38BDF8;
+      --navy-dark: #0284C7;
+      --primary: #38BDF8;
+      --primary-soft: rgba(56, 189, 248, 0.15);
+      --cyan: #22D3EE;
+      --green: #10B981;
+      --green-text: #6EE7B7;
+      --green-soft: rgba(16, 185, 129, 0.15);
+      --amber: #F59E0B;
+      --amber-text: #FCD34D;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --red: #EF4444;
+      --red-text: #FCA5A5;
+      --red-soft: rgba(239, 68, 68, 0.16);
+      --indigo: #818CF8;
+      --indigo-soft: rgba(129, 140, 248, 0.16);
+      --shadow: 0 6px 22px rgba(0, 0, 0, 0.4);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 20px 18px 48px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    /* HEADER HERO */
+    .hero {
+      padding: 22px 24px;
+      border-top: 6px solid var(--cyan);
+      margin-bottom: 18px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+    }
+    .pill-primary { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+    .pill-success { background: var(--green-soft); border-color: var(--green); color: var(--green-text); }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(22px, 2.8vw, 31px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .lead {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-muted);
+      max-width: 78ch;
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 40px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+    .btn:hover { border-color: var(--primary); background: var(--surface-alt); }
+    .btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .btn.active {
+      background: var(--navy-dark);
+      border-color: var(--navy-dark);
+      color: #FFFFFF;
+    }
+
+    /* CARGO PROFILE BAR */
+    .mode-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .mode-btn {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 13px 16px;
+      border-radius: 13px;
+      border: 2px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+    .mode-btn:hover { border-color: var(--primary); }
+    .mode-btn:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .mode-btn.active-med {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .mode-btn.active-bio {
+      border-color: var(--green);
+      background: var(--green-soft);
+    }
+    .mode-ico {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #FFFFFF;
+    }
+    .mode-btn strong { display: block; font-size: 14px; font-weight: 800; }
+    .mode-btn span { display: block; font-size: 12.5px; color: var(--text-muted); margin-top: 3px; }
+
+    /* ROLE FILTER */
+    .shift-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .shift-label {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-right: 4px;
+    }
+
+    /* SECTION HEADING */
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin: 26px 0 12px;
+    }
+    .sec-head h2 {
+      margin: 0;
+      font-size: 18.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+    .sec-head p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* ANATOMY & TFT 5-SCREEN PREVIEW */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+    }
+
+    .anatomy-card {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .anatomy-svg-wrap {
+      background: linear-gradient(180deg, #F0F9FF 0%, #E0F2FE 100%);
+      border: 1px solid #BAE6FD;
+      border-radius: 14px;
+      padding: 8px;
+    }
+    html[data-theme="dark"] .anatomy-svg-wrap {
+      background: linear-gradient(180deg, #0B1626 0%, #13263E 100%);
+      border-color: #2B425E;
+    }
+    .anatomy-svg-wrap svg { width: 100%; height: auto; display: block; }
+
+    .legend-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .legend-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      font-size: 12.5px;
+    }
+    .num-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--navy-dark);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .legend-item strong { display: block; font-size: 12.8px; color: var(--text); }
+    .legend-item span { color: var(--text-muted); font-size: 12px; }
+
+    /* 5 TFT SCREEN MODES CARD */
+    .tft-card {
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .tft-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tft-tab {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tft-tab:hover { border-color: var(--primary); }
+    .tft-tab:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+    .tft-tab.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #FFFFFF;
+    }
+    .tft-bezel {
+      background: #0F172A;
+      border: 4px solid #334155;
+      border-radius: 14px;
+      padding: 10px;
+      box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.6);
+    }
+    .tft-bezel svg { width: 100%; height: auto; display: block; border-radius: 6px; }
+    .tft-caption {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border-soft);
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: auto;
+    }
+    .tft-caption strong { color: var(--text); display: block; margin-bottom: 2px; font-size: 13px; }
+
+    /* 6 STEPS WORKFLOW GRID */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: opacity 0.2s ease, border-color 0.2s ease;
+    }
+    .step-card.dimmed { opacity: 0.26; }
+    .step-card.golden {
+      border: 2px solid var(--amber);
+      box-shadow: 0 0 0 3px var(--amber-soft), var(--shadow);
+    }
+
+    .step-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border-soft);
+      gap: 8px;
+    }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+    .where-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .step-art {
+      width: 100%;
+      background: #F8FAFC;
+      border-bottom: 1px solid var(--border-soft);
+      overflow: hidden;
+    }
+    html[data-theme="dark"] .step-art { background: #0A1422; }
+    .step-art svg { width: 100%; height: auto; display: block; }
+
+    .step-body {
+      padding: 14px 16px 12px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .step-body h3 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.32;
+    }
+    .step-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13px;
+    }
+    .step-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+    .bullet-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      display: grid;
+      place-items: center;
+      font-size: 11.5px;
+      font-weight: 800;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-check {
+      margin-top: auto;
+      padding: 10px 14px;
+      border-top: 1px solid var(--border-soft);
+      background: var(--green-soft);
+      color: var(--green-text);
+      font-size: 12.5px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .step-card.golden .step-check {
+      background: var(--amber-soft);
+      color: var(--amber-text);
+    }
+
+    /* QR OTP PIPELINE BANNER */
+    .qr-flow-card {
+      padding: 18px 20px;
+    }
+    .qr-flow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .qr-node {
+      position: relative;
+      padding: 13px 14px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+    .qr-node-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+    .qr-step-pill {
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--cyan);
+    }
+    .qr-node p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* SIGNALS & DO/DONT */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 16px;
+    }
+    .signals-card { padding: 18px; }
+    .signal-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    .signal-item {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 12px;
+      align-items: center;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-alt);
+    }
+    .sig-g { border-left: 5px solid var(--green); }
+    .sig-b { border-left: 5px solid var(--primary); }
+    .sig-a { border-left: 5px solid var(--amber); }
+    .sig-r { border-left: 5px solid var(--red); }
+    .signal-item strong { display: block; font-size: 13.5px; }
+    .signal-item span { display: block; font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+
+    .dodont-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      height: 100%;
+    }
+    .do-card, .dont-card {
+      padding: 16px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .do-card { background: var(--green-soft); border-color: var(--green); }
+    .dont-card { background: var(--red-soft); border-color: var(--red); }
+    .do-card h3 { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--green-text); display: flex; align-items: center; gap: 7px; }
+    .dont-card h3 { margin: 0 0 10px; font-size: 15px; font-weight: 800; color: var(--red-text); display: flex; align-items: center; gap: 7px; }
+    .dd-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 12.8px; }
+    .dd-list li { display: flex; align-items: flex-start; gap: 8px; line-height: 1.44; color: var(--text); }
+
+    footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+    @media (max-width: 1140px) {
+      .overview-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .qr-flow-grid { grid-template-columns: repeat(2, 1fr); }
+      .bottom-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .page { padding: 12px 10px 32px; }
+      .mode-bar, .legend-grid, .steps-grid, .qr-flow-grid, .dodont-grid { grid-template-columns: 1fr; }
+      .signal-item { grid-template-columns: 1fr; }
+    }
+    @media print {
+      @page { size: A3 landscape; margin: 8mm; }
+      html, body { background: #FFFFFF !important; color: #0F172A !important; }
+      .top-actions, .shift-bar { display: none !important; }
+      .card { box-shadow: none !important; break-inside: avoid; }
+      .step-card.dimmed { opacity: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <!-- HERO -->
+    <header class="card hero">
+      <div class="hero-top">
+        <div>
+          <div class="pill-row">
+            <span class="pill pill-primary">INFOGRAPHIC QUY TRÌNH CHUẨN v2.0</span>
+            <span class="pill">THÙNG LẠNH THÔNG MINH BOX_N32_01</span>
+            <span class="pill pill-success">NHÓM 32 • ĐỒ ÁN 1 • UTH</span>
+          </div>
+          <h1>Quy Trình Làm Việc Với Thùng Lạnh Thông Minh</h1>
+          <p class="lead">
+            Hướng dẫn trực quan <strong>6 bước vận hành thực tế</strong>: Kiểm tra Đá Gel &amp; Khóa nguồn thông minh &rarr;
+            Quét QR Setup đơn sớm &rarr; Nhích lạnh bù &amp; Thổi nguội chống cầu nhiệt &rarr; Mã QR OTP xác nhận Máy chủ &amp; Kiểm định Blockchain.
+          </p>
+        </div>
+        <div class="top-actions">
+          <button id="themeBtn" class="btn" type="button" aria-label="Chuyển chế độ giao diện Sáng hoặc Tối">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+            <span id="themeLabel">Chế độ Tối</span>
+          </button>
+          <button id="printBtn" class="btn" type="button" aria-label="In Poster hoặc lưu PDF">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            In Poster / PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- PROFILE SWITCHER -->
+      <div class="mode-bar" role="group" aria-label="Chọn nhóm đối tượng bảo quản">
+        <button id="btnMed" class="mode-btn active-med" type="button">
+          <div class="mode-ico" style="background:#0284C7;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 3h6M10 3v5l-4 7a3 3 0 0 0 2.6 4.5h6.8A3 3 0 0 0 18 15l-4-7V3"></path>
+              <line x1="8" y1="14" x2="16" y2="14"></line>
+            </svg>
+          </div>
+          <div>
+            <strong>Chế độ Y tế: Vắc-xin, Túi máu &amp; Mẫu kín (10.0°C • RH_set = OFF)</strong>
+            <span>Đặt độ ẩm về <strong>OFF (0%)</strong>: Khóa cứng phun sương, tắt báo lỗi thiếu ẩm, giữ khoang khô sạch kết hợp Đá Gel.</span>
+          </div>
+        </button>
+
+        <button id="btnBio" class="mode-btn" type="button">
+          <div class="mode-ico" style="background:#059669;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+            </svg>
+          </div>
+          <div>
+            <strong>Chế độ Sinh học / Nông sản: Dược liệu tươi &amp; Mẫu cấy (15.0°C • RH_set = 65%)</strong>
+            <span>Làm mát kết hợp <strong>phun sương ngắt quãng (3s phun / 7s nghỉ)</strong> chống héo khô, khóa trần an toàn 85% RH.</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- SHIFT FILTER -->
+      <div class="shift-bar" role="group" aria-label="Lọc bước thao tác theo vị trí nhân viên">
+        <span class="shift-label">Lọc theo ca trực:</span>
+        <button class="btn active" type="button" data-shift="ALL">Toàn bộ hành trình (Bước 1–6)</button>
+        <button class="btn" type="button" data-shift="KHO">Nhân viên Kho xuất (Bước 1–4)</button>
+        <button class="btn" type="button" data-shift="GIAO">Nhân viên Vận chuyển (Bước 4–5)</button>
+        <button class="btn" type="button" data-shift="NHAN">Nhân viên Điểm nhận (Bước 6)</button>
+      </div>
+    </header>
+
+    <!-- PART 1: DEVICE ANATOMY + 5 TFT SCREEN MODES -->
+    <div class="sec-head">
+      <h2>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+        Cấu Tạo Vận Hành &amp; 5 Chế Độ Màn Hình Thông Minh
+      </h2>
+      <p>Mặc định màn hình <strong>ẩn mã QR</strong> để hiển thị số rõ ràng — bấm vào từng thẻ bên phải để xem 5 giao diện màn hình TFT</p>
+    </div>
+
+    <section class="overview-grid">
+      <!-- LEFT: ANATOMY -->
+      <div class="card anatomy-card">
+        <div class="anatomy-svg-wrap">
+          <svg viewBox="0 0 650 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sơ đồ 6 vị trí thao tác trên thùng lạnh thông minh BOX_N32_01">
+            <!-- Desk -->
+            <rect x="20" y="252" width="610" height="12" rx="6" fill="#CBD5E1"></rect>
+            <!-- Handle -->
+            <path d="M 188 84 C 188 34, 344 34, 344 84" fill="none" stroke="#164E63" stroke-width="13" stroke-linecap="round"></path>
+            <path d="M 230 47 L 302 47" fill="none" stroke="#0284C7" stroke-width="7" stroke-linecap="round"></path>
+
+            <!-- Cooler Body -->
+            <rect x="118" y="94" width="286" height="158" rx="16" fill="#FFFFFF" stroke="#164E63" stroke-width="3"></rect>
+            <!-- Inner Chamber Cutaway -->
+            <rect x="134" y="124" width="136" height="114" rx="10" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 3"></rect>
+            <!-- Gel Pack at bottom/side of chamber -->
+            <rect x="144" y="214" width="116" height="16" rx="4" fill="#0284C7"></rect>
+            <text x="202" y="226" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">ĐÁ GEL TÍCH LẠNH</text>
+            <!-- Inner 40mm cold fan -->
+            <rect x="252" y="144" width="12" height="38" rx="3" fill="#0F172A"></rect>
+            <!-- Vials -->
+            <rect x="156" y="176" width="20" height="32" rx="3" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></rect>
+            <rect x="154" y="169" width="24" height="7" rx="2" fill="#0284C7"></rect>
+            <rect x="184" y="176" width="20" height="32" rx="3" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></rect>
+            <rect x="182" y="169" width="24" height="7" rx="2" fill="#0284C7"></rect>
+            <rect x="212" y="176" width="20" height="32" rx="3" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></rect>
+            <rect x="210" y="169" width="24" height="7" rx="2" fill="#0284C7"></rect>
+            <text x="194" y="144" text-anchor="middle" fill="#0369A1" font-size="11.5" font-weight="800">KHOANG LẠNH 6–8L</text>
+            <text x="194" y="158" text-anchor="middle" fill="#0369A1" font-size="10.5">Quạt lạnh 40mm + SHT30</text>
+
+            <!-- Lid + MC-38 Reed Switch -->
+            <rect x="110" y="76" width="302" height="32" rx="10" fill="#0284C7" stroke="#164E63" stroke-width="3"></rect>
+            <rect x="252" y="102" width="24" height="16" rx="4" fill="#F59E0B" stroke="#164E63" stroke-width="2"></rect>
+
+            <!-- Control Box (NO ALWAYS-ON QR!) -->
+            <rect x="282" y="120" width="112" height="120" rx="10" fill="#1E293B" stroke="#0F172A" stroke-width="2.5"></rect>
+            <rect x="291" y="129" width="94" height="62" rx="6" fill="#0B1324" stroke="#64748B" stroke-width="1.5"></rect>
+            <text x="338" y="144" text-anchor="middle" fill="#93C5FD" font-size="9.5" font-weight="700">12V AC • ĐÁ GEL OK</text>
+            <text x="338" y="167" text-anchor="middle" fill="#38BDF8" font-size="18" font-weight="900">10.0°C</text>
+            <rect x="296" y="175" width="84" height="11" rx="3" fill="#059669"></rect>
+            <text x="338" y="183.5" text-anchor="middle" fill="#FFFFFF" font-size="8.5" font-weight="800">ĐÃ ĐÁP ỨNG ✓</text>
+
+            <!-- 4 Buttons -->
+            <circle cx="303" cy="210" r="8" fill="#0284C7"></circle>
+            <circle cx="326" cy="210" r="8" fill="#64748B"></circle>
+            <circle cx="349" cy="210" r="8" fill="#64748B"></circle>
+            <circle cx="372" cy="210" r="8" fill="#059669"></circle>
+            <text x="303" y="230" text-anchor="middle" fill="#93C5FD" font-size="10.5" font-weight="800">MODE</text>
+            <text x="372" y="230" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="800">OK/QR</text>
+
+            <!-- Side Power & Hot Fan Module -->
+            <rect x="404" y="116" width="68" height="128" rx="10" fill="#334155" stroke="#1E293B" stroke-width="2.5"></rect>
+            <circle cx="438" cy="164" r="23" fill="#0F172A" stroke="#94A3B8" stroke-width="2"></circle>
+            <circle cx="438" cy="164" r="6" fill="#64748B"></circle>
+            <path d="M438 145 C447 149, 447 158, 438 158 C429 158, 429 149, 438 145 Z" fill="#CBD5E1"></path>
+            <path d="M457 164 C453 173, 444 173, 444 164 C444 155, 453 155, 457 164 Z" fill="#CBD5E1"></path>
+            <path d="M438 183 C429 179, 429 170, 438 170 C447 170, 447 179, 438 183 Z" fill="#CBD5E1"></path>
+            <path d="M419 164 C423 155, 432 155, 432 164 C432 173, 423 173, 419 164 Z" fill="#CBD5E1"></path>
+            <!-- LED & Buzzer -->
+            <circle cx="424" cy="130" r="5" fill="#10B981" stroke="#FFFFFF" stroke-width="1.2"></circle>
+            <rect x="436" y="126" width="22" height="8" rx="3" fill="#0F172A"></rect>
+            <!-- XT60 -->
+            <rect x="421" y="204" width="34" height="20" rx="4" fill="#FACC15" stroke="#854D0E" stroke-width="2"></rect>
+            <circle cx="431" cy="214" r="3" fill="#78350F"></circle>
+            <circle cx="445" cy="214" r="3" fill="#78350F"></circle>
+            <text x="438" y="237" text-anchor="middle" fill="#FDE047" font-size="10.5" font-weight="800">XT60</text>
+
+            <!-- Callouts 1..6 -->
+            <line x1="252" y1="78" x2="96" y2="46" stroke="#164E63" stroke-width="2" stroke-dasharray="4 3"></line>
+            <circle cx="82" cy="42" r="15" fill="#164E63" stroke="#FFFFFF" stroke-width="2"></circle>
+            <text x="82" y="47" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">1</text>
+
+            <line x1="144" y1="220" x2="66" y2="210" stroke="#164E63" stroke-width="2" stroke-dasharray="4 3"></line>
+            <circle cx="52" cy="208" r="15" fill="#0284C7" stroke="#FFFFFF" stroke-width="2"></circle>
+            <text x="52" y="213" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">2</text>
+
+            <line x1="338" y1="129" x2="544" y2="48" stroke="#164E63" stroke-width="2" stroke-dasharray="4 3"></line>
+            <circle cx="558" cy="44" r="15" fill="#0284C7" stroke="#FFFFFF" stroke-width="2"></circle>
+            <text x="558" y="49" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">3</text>
+
+            <line x1="338" y1="240" x2="338" y2="268" stroke="#164E63" stroke-width="2" stroke-dasharray="4 3"></line>
+            <circle cx="338" cy="268" r="15" fill="#4F46E5" stroke="#FFFFFF" stroke-width="2"></circle>
+            <text x="338" y="273" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">4</text>
+
+            <line x1="458" y1="129" x2="554" y2="122" stroke="#164E63" stroke-width="2" stroke-dasharray="4 3"></line>
+            <circle cx="568" cy="120" r="15" fill="#059669" stroke="#FFFFFF" stroke-width="2"></circle>
+            <text x="568" y="125" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">5</text>
+
+            <line x1="472" y1="196" x2="554" y2="206" stroke="#164E63" stroke-width="2" stroke-dasharray="4 3"></line>
+            <circle cx="568" cy="208" r="15" fill="#D97706" stroke="#FFFFFF" stroke-width="2"></circle>
+            <text x="568" y="213" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">6</text>
+          </svg>
+        </div>
+
+        <div class="legend-grid">
+          <div class="legend-item"><span class="num-dot">1</span><div><strong>Nắp kín &amp; Cảm biến từ MC-38</strong><span>Nhận biết mở nắp bỏ Đá Gel &amp; báo động hở nắp &gt; 10s (kể cả khi chạy Pin).</span></div></div>
+          <div class="legend-item"><span class="num-dot" style="background:#0284C7;">2</span><div><strong>Khoang Đá Gel + Quạt lạnh 40mm</strong><span>Có Đá Gel mới chạy sò; quạt lạnh tự tắt khi thổi nguội mặt nóng.</span></div></div>
+          <div class="legend-item"><span class="num-dot" style="background:#0284C7;">3</span><div><strong>Màn hình TFT 2.4" (5 chế độ)</strong><span>Đổi nền theo nguồn 12V / Pin; mặc định ẩn QR, chỉ bật QR OTP 60s khi gọi.</span></div></div>
+          <div class="legend-item"><span class="num-dot" style="background:#4F46E5;">4</span><div><strong>4 Phím điều khiển &amp; Gọi QR</strong><span>Chỉnh T_set, RH=OFF, gọi Mã QR OTP &amp; kích hoạt Chuẩn bị xuất kho.</span></div></div>
+          <div class="legend-item"><span class="num-dot" style="background:#059669;">5</span><div><strong>Đèn LED chuẩn &amp; Còi PING</strong><span>Sáng xanh khi đạt nhiệt; kêu PING cho bỏ mẫu; hú còi khi hở nắp/sự cố.</span></div></div>
+          <div class="legend-item"><span class="num-dot" style="background:#D97706;">6</span><div><strong>Quạt nóng 90mm &amp; Giắc XT60</strong><span>GPIO xác nhận có nguồn 12V thật mới mở khóa tải; thổi nguội trước khi rút.</span></div></div>
+        </div>
+      </div>
+
+      <!-- RIGHT: INTERACTIVE 5 TFT SCREEN MODES -->
+      <div class="card tft-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <strong style="font-size:14.5px;font-weight:800;">5 Chế Độ Hiển Thị Màn Hình TFT (320×240)</strong>
+          <span class="pill pill-primary" style="font-size:11px;">Bấm để xem thử</span>
+        </div>
+        <div class="tft-tabs" role="tablist" aria-label="Chọn xem 5 chế độ màn hình TFT">
+          <button class="tft-tab active" type="button" data-tft="AC">1. Cắm nguồn 12V</button>
+          <button class="tft-tab" type="button" data-tft="PIN">2. Chạy Pin UPS</button>
+          <button class="tft-tab" type="button" data-tft="MENU">3. Menu (RH=OFF)</button>
+          <button class="tft-tab" type="button" data-tft="QR">4. Mã QR OTP 60s</button>
+          <button class="tft-tab" type="button" data-tft="ALARM">5. Sự kiện / Cảnh báo</button>
+        </div>
+
+        <div class="tft-bezel">
+          <!-- Screen 1: AC Docking Default -->
+          <svg id="tftSvgAC" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+            <rect width="320" height="200" fill="#0F172A"></rect>
+            <rect width="320" height="28" fill="#0284C7"></rect>
+            <text x="12" y="18" fill="#FFFFFF" font-size="11" font-weight="800">BOX_N32_01 • Wi-Fi OK</text>
+            <text x="308" y="18" text-anchor="end" fill="#E0F2FE" font-size="11" font-weight="800">12V AC • PID</text>
+            <text x="20" y="54" fill="#94A3B8" font-size="11" font-weight="700">NHIỆT ĐỘ BUỒNG LẠNH</text>
+            <text x="20" y="102" fill="#38BDF8" font-size="44" font-weight="900">10.0°C</text>
+            <text x="20" y="125" fill="#CBD5E1" font-size="12" font-weight="600">Đặt: 10.0°C  |  Độ ẩm: OFF (Khô)</text>
+            <rect x="206" y="44" width="98" height="44" rx="8" fill="#1E293B" stroke="#334155"></rect>
+            <text x="255" y="61" text-anchor="middle" fill="#94A3B8" font-size="10" font-weight="700">ĐÁ GEL</text>
+            <text x="255" y="79" text-anchor="middle" fill="#34D399" font-size="12" font-weight="800">ĐÃ CÓ ĐÁ ✓</text>
+            <rect x="206" y="96" width="98" height="44" rx="8" fill="#1E293B" stroke="#334155"></rect>
+            <text x="255" y="113" text-anchor="middle" fill="#94A3B8" font-size="10" font-weight="700">MẶT NÓNG / SÒ</text>
+            <text x="255" y="131" text-anchor="middle" fill="#F8FAFC" font-size="11.5" font-weight="700">44°C • PWM 42%</text>
+            <rect x="16" y="154" width="288" height="32" rx="8" fill="#059669"></rect>
+            <text x="160" y="174" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="800">ĐÃ ĐÁP ỨNG • SẴN SÀNG XUẤT KHO</text>
+          </svg>
+
+          <!-- Screen 2: UPS Battery Transit -->
+          <svg id="tftSvgPIN" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+            <rect width="320" height="200" fill="#05080F"></rect>
+            <rect width="320" height="26" fill="#1E1B4B"></rect>
+            <text x="12" y="17" fill="#A5B4FC" font-size="10.5" font-weight="800">CHẾ ĐỘ PIN DI CHUYỂN (BL 20%)</text>
+            <text x="308" y="17" text-anchor="end" fill="#6EE7B7" font-size="11" font-weight="800">PIN 86%</text>
+            <text x="160" y="96" text-anchor="middle" fill="#E2E8F0" font-size="52" font-weight="900">10.1°C</text>
+            <text x="160" y="124" text-anchor="middle" fill="#6EE7B7" font-size="13" font-weight="800">NẮP ĐÓNG KÍN • ĐÁ GEL GIỮ LẠNH</text>
+            <rect x="24" y="148" width="272" height="34" rx="8" fill="#111827" stroke="#374151"></rect>
+            <text x="160" y="169" text-anchor="middle" fill="#9CA3AF" font-size="11.5" font-weight="700">Hộp đen LittleFS: Đã lưu #248 bản ghi (10s/lần)</text>
+          </svg>
+
+          <!-- Screen 3: Local Menu RH = OFF -->
+          <svg id="tftSvgMENU" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+            <rect width="320" height="200" fill="#0F172A"></rect>
+            <rect width="320" height="28" fill="#334155"></rect>
+            <text x="160" y="18" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">CÀI ĐẶT THAM SỐ TẠI THÙNG (Tự thoát 10s)</text>
+            <rect x="20" y="42" width="280" height="34" rx="7" fill="#1E293B"></rect>
+            <text x="34" y="63" fill="#CBD5E1" font-size="12" font-weight="700">1. Ngưỡng nhiệt T_set:</text>
+            <text x="286" y="63" text-anchor="end" fill="#38BDF8" font-size="13" font-weight="800">10.0 °C</text>
+            <rect x="20" y="84" width="280" height="38" rx="7" fill="#0284C7" stroke="#7DD3FC" stroke-width="2"></rect>
+            <text x="34" y="107" fill="#FFFFFF" font-size="12" font-weight="800">2. Kiểm soát ẩm RH_set:</text>
+            <text x="286" y="107" text-anchor="end" fill="#FEF08A" font-size="13.5" font-weight="900">◄ OFF (Y tế) ►</text>
+            <rect x="20" y="130" width="280" height="34" rx="7" fill="#1E293B"></rect>
+            <text x="34" y="151" fill="#CBD5E1" font-size="12" font-weight="700">3. Luật điều khiển:</text>
+            <text x="286" y="151" text-anchor="end" fill="#CBD5E1" font-size="13" font-weight="800">PID-PWM</text>
+            <text x="160" y="186" text-anchor="middle" fill="#94A3B8" font-size="11" font-weight="700">▲/▼ để chỉnh  •  Nhấn OK để lưu NVS</text>
+          </svg>
+
+          <!-- Screen 4: Dynamic OTP QR Session -->
+          <svg id="tftSvgQR" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+            <rect width="320" height="200" fill="#0F172A"></rect>
+            <rect width="320" height="28" fill="#059669"></rect>
+            <text x="12" y="18" fill="#FFFFFF" font-size="11" font-weight="800">MÃ XÁC THỰC PHIÊN (OTP)</text>
+            <text x="308" y="18" text-anchor="end" fill="#FEF08A" font-size="11.5" font-weight="900">Còn 00:48s</text>
+            <!-- Crisp QR -->
+            <rect x="22" y="42" width="118" height="118" rx="8" fill="#FFFFFF"></rect>
+            <rect x="32" y="52" width="26" height="26" fill="#0F172A"></rect>
+            <rect x="36" y="56" width="18" height="18" fill="#FFFFFF"></rect>
+            <rect x="40" y="60" width="10" height="10" fill="#0F172A"></rect>
+            <rect x="104" y="52" width="26" height="26" fill="#0F172A"></rect>
+            <rect x="108" y="56" width="18" height="18" fill="#FFFFFF"></rect>
+            <rect x="112" y="60" width="10" height="10" fill="#0F172A"></rect>
+            <rect x="32" y="124" width="26" height="26" fill="#0F172A"></rect>
+            <rect x="36" y="128" width="18" height="18" fill="#FFFFFF"></rect>
+            <rect x="40" y="132" width="10" height="10" fill="#0F172A"></rect>
+            <rect x="68" y="56" width="12" height="12" fill="#0F172A"></rect>
+            <rect x="84" y="72" width="12" height="12" fill="#0F172A"></rect>
+            <rect x="66" y="92" width="24" height="12" fill="#0F172A"></rect>
+            <rect x="98" y="96" width="18" height="16" fill="#0F172A"></rect>
+            <rect x="70" y="118" width="14" height="28" fill="#0F172A"></rect>
+            <rect x="92" y="128" width="36" height="14" fill="#0F172A"></rect>
+            <!-- Metadata -->
+            <text x="154" y="62" fill="#38BDF8" font-size="12.5" font-weight="800">ID: BOX_N32_01</text>
+            <text x="154" y="82" fill="#6EE7B7" font-size="11.5" font-weight="700">✓ Đã có mã ACK Máy chủ</text>
+            <text x="154" y="102" fill="#CBD5E1" font-size="11">Bản ghi chốt: seq #126</text>
+            <text x="154" y="120" fill="#94A3B8" font-size="10.5">Quét để Setup / Chốt đơn</text>
+            <rect x="154" y="134" width="146" height="10" rx="5" fill="#1E293B"></rect>
+            <rect x="154" y="134" width="112" height="10" rx="5" fill="#10B981"></rect>
+            <text x="160" y="182" text-anchor="middle" fill="#94A3B8" font-size="10.5">Hết 60 giây mã tự hủy &amp; quay về màn hình chính</text>
+          </svg>
+
+          <!-- Screen 5: Priority Event / Alarm Overlay -->
+          <svg id="tftSvgALARM" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+            <rect width="320" height="200" fill="#451A03"></rect>
+            <rect x="8" y="8" width="304" height="184" rx="10" fill="none" stroke="#F59E0B" stroke-width="4"></rect>
+            <rect x="74" y="24" width="172" height="26" rx="13" fill="#F59E0B"></rect>
+            <text x="160" y="41" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="900">CẢNH BÁO ƯU TIÊN!</text>
+            <text x="160" y="88" text-anchor="middle" fill="#FEF3C7" font-size="21" font-weight="900">NẮP ĐANG MỞ &gt; 10s</text>
+            <text x="160" y="116" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="700">Nhiệt hiện tại: 11.4°C (Đang chạy Pin UPS)</text>
+            <rect x="34" y="138" width="252" height="34" rx="8" fill="#D97706"></rect>
+            <text x="160" y="159" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="900">ẤN KHÍT NẮP THÙNG NGAY!</text>
+          </svg>
+        </div>
+
+        <div id="tftDesc" class="tft-caption">
+          <strong>1. Màn hình Mặc định khi Cắm nguồn 12V:</strong>
+          Chỉ sáng khi GPIO xác nhận có điện 12V ổn định. Không hiện mã QR để thông số nhiệt độ, trạng thái Đá Gel và tiến độ làm lạnh hiển thị to, thoáng, dễ quan sát từ xa.
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 2: 6 VISUAL WORKFLOW STEPS -->
+    <div class="sec-head">
+      <h2>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+        Quy Trình 6 Bước Làm Việc Thực Tế Của Nhân Viên
+      </h2>
+      <p>Tuân thủ đúng thứ tự <strong>Bước 1 &rarr; Bước 6</strong> để giữ chuẩn nhiệt độ và đảm bảo 100% dữ liệu xác thực Máy chủ</p>
+    </div>
+
+    <section class="steps-grid">
+      <!-- STEP 1: PLUG 12V + GEL PACK INTERLOCK -->
+      <article class="card step-card" data-shifts="KHO">
+        <div class="step-top">
+          <span class="step-badge" style="background:#164E63;">BƯỚC 1</span>
+          <span class="where-tag">Tại Kho xuất</span>
+        </div>
+        <div class="step-art">
+          <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cắm giắc XT60 và bỏ Đá Gel tích lạnh để mở khóa làm lạnh">
+            <rect width="380" height="210" fill="#EFF6FF"></rect>
+            <!-- XT60 Plug left -->
+            <rect x="18" y="114" width="54" height="34" rx="6" fill="#334155"></rect>
+            <text x="45" y="135" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="800">12V AC</text>
+            <path d="M 72 131 L 106 131" stroke="#0F172A" stroke-width="4"></path>
+            <rect x="104" y="121" width="28" height="20" rx="4" fill="#FACC15" stroke="#854D0E" stroke-width="2"></rect>
+            <text x="74" y="102" text-anchor="middle" fill="#164E63" font-size="11" font-weight="800">1. Cắm XT60</text>
+
+            <!-- Box with Open Lid & Gel Pack dropping in -->
+            <g transform="translate(148, 86) rotate(-22)">
+              <rect x="0" y="-18" width="164" height="18" rx="6" fill="#0284C7" stroke="#164E63" stroke-width="2"></rect>
+            </g>
+            <rect x="146" y="90" width="176" height="96" rx="12" fill="#FFFFFF" stroke="#164E63" stroke-width="2.5"></rect>
+            <rect x="160" y="104" width="148" height="68" rx="8" fill="#E0F2FE" stroke="#38BDF8" stroke-width="1.8"></rect>
+            <!-- Gel Pack dropping arrow -->
+            <rect x="184" y="64" width="98" height="24" rx="6" fill="#0284C7" stroke="#FFFFFF" stroke-width="2"></rect>
+            <text x="233" y="80" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">2. BỎ ĐÁ GEL</text>
+            <path d="M 233 92 L 233 122" stroke="#0284C7" stroke-width="3" stroke-linecap="round"></path>
+            <polygon points="233,128 227,118 239,118" fill="#0284C7"></polygon>
+            <rect x="176" y="146" width="116" height="18" rx="4" fill="#0369A1"></rect>
+            <text x="234" y="159" text-anchor="middle" fill="#E0F2FE" font-size="10" font-weight="800">Cảm biến nắp + SHT30 nhận đá</text>
+
+            <!-- Top Pill -->
+            <rect x="18" y="16" width="172" height="24" rx="12" fill="#059669"></rect>
+            <text x="104" y="32" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">Có Đá Gel mới bật Sò &amp; Quạt</text>
+          </svg>
+        </div>
+        <div class="step-body">
+          <h3>Cắm sạc 12V &amp; Đặt Đá Gel tích lạnh</h3>
+          <ul class="step-list">
+            <li><span class="bullet-num">1</span><span>Cắm chặt <strong>giắc vàng XT60</strong> (đặt mặt quạt hông cách tường &ge; 10 cm). Màn hình bật giao diện Cắm nguồn.</span></li>
+            <li><span class="bullet-num">2</span><span>Nếu khoang còn nóng, thùng <strong>chưa bật sò/quạt</strong> mà nhắc đặt Đá Gel.</span></li>
+            <li><span class="bullet-num">3</span><span>Mở nắp đặt <strong>Đá Gel đã cấp lạnh</strong> vào khoang rồi đóng kín nắp để cảm biến xác nhận và bắt đầu kéo nhiệt.</span></li>
+          </ul>
+        </div>
+        <div class="step-check">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Đạt khi màn hình báo “Đã có Đá Gel • Đang kéo nhiệt”</span>
+        </div>
+      </article>
+
+      <!-- STEP 2: EARLY QR SETUP & ACTIVE HOLDING -->
+      <article class="card step-card" data-shifts="KHO">
+        <div class="step-top">
+          <span class="step-badge" style="background:#0284C7;">BƯỚC 2</span>
+          <span class="where-tag">Tại Kho xuất (Lúc chờ mát)</span>
+        </div>
+        <div class="step-art">
+          <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quét QR mở App Setup sớm trong lúc chờ thùng làm lạnh về đèn Xanh">
+            <rect width="380" height="210" fill="#F0F9FF"></rect>
+            <!-- Cooler screen showing OTP QR on press -->
+            <rect x="18" y="38" width="142" height="136" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="2"></rect>
+            <rect x="30" y="50" width="118" height="84" rx="6" fill="#FFFFFF"></rect>
+            <rect x="42" y="60" width="22" height="22" fill="#0F172A"></rect>
+            <rect x="94" y="60" width="22" height="22" fill="#0F172A"></rect>
+            <rect x="42" y="102" width="22" height="22" fill="#0F172A"></rect>
+            <rect x="72" y="76" width="16" height="16" fill="#0284C7"></rect>
+            <rect x="74" y="104" width="38" height="14" fill="#0F172A"></rect>
+            <rect x="30" y="142" width="118" height="20" rx="5" fill="#059669"></rect>
+            <text id="svgS2Ready" x="89" y="156" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">10.0°C • ĐÃ ĐÁP ỨNG</text>
+
+            <!-- Scan beam -->
+            <polygon points="150,64 218,46 218,156 150,128" fill="#38BDF8" opacity="0.24"></polygon>
+            <text x="184" y="176" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="800">Setup sớm</text>
+
+            <!-- Phone App Config -->
+            <rect x="218" y="18" width="142" height="174" rx="16" fill="#0F172A"></rect>
+            <rect x="226" y="30" width="126" height="150" rx="10" fill="#FFFFFF"></rect>
+            <rect x="234" y="38" width="110" height="20" rx="5" fill="#E0F2FE"></rect>
+            <text x="289" y="52" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="800">SETUP CHUYẾN HÀNG</text>
+            <text id="svgS2Cfg1" x="238" y="76" fill="#0F172A" font-size="11" font-weight="700">• Nhiệt đặt: 10.0°C</text>
+            <text id="svgS2Cfg2" x="238" y="95" fill="#0F172A" font-size="11" font-weight="700">• Độ ẩm: OFF (Khô)</text>
+            <text x="238" y="114" fill="#475569" font-size="10.5">• Wi-Fi &amp; Mã đơn: OK</text>
+            <rect x="238" y="128" width="102" height="26" rx="8" fill="#0284C7"></rect>
+            <text x="289" y="145" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">LƯU SETUP ✓</text>
+            <text x="289" y="170" text-anchor="middle" fill="#059669" font-size="10" font-weight="800">Chờ bỏ mẫu</text>
+          </svg>
+        </div>
+        <div class="step-body">
+          <h3>Quét QR Setup đơn sớm &amp; Chờ đèn Xanh</h3>
+          <ul class="step-list">
+            <li><span class="bullet-num">1</span><span>Trong lúc chờ mát, bấm nút gọi <strong>Mã QR OTP (60s)</strong> trên thùng để quét mở trang Setup trên điện thoại.</span></li>
+            <li><span class="bullet-num">2</span><span id="step2Txt2">Chọn chế độ <strong>10.0°C • RH = OFF</strong>, kiểm tra Wi-Fi, nhập thông tin lô hàng rồi nhấn <strong>Lưu Setup</strong>.</span></li>
+            <li><span class="bullet-num">3</span><span>Thùng giữ chuẩn nhiệt độ không làm tan Đá Gel và bật <strong>đèn Xanh “ĐÃ ĐÁP ỨNG”</strong>.</span></li>
+          </ul>
+        </div>
+        <div class="step-check">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span id="step2Check">Đạt khi App báo “Đã lưu Setup” &amp; Thùng sáng Xanh 10.0°C</span>
+        </div>
+      </article>
+
+      <!-- STEP 3 GOLDEN RULE: SUB-COOL BOOST + HOT FAN COOL-DOWN + COLD FAN OFF -->
+      <article class="card step-card golden" data-shifts="KHO">
+        <div class="step-top" style="background:var(--amber-soft);">
+          <span class="step-badge" style="background:#D97706;">BƯỚC 3 • QUY TẮC VÀNG</span>
+          <span class="where-tag" style="color:var(--amber-text);">Vẫn cắm điện 12V</span>
+        </div>
+        <div class="step-art">
+          <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nhích lạnh bù, tắt quạt lạnh bên trong, bật quạt nóng thổi nguội đến khi kêu PING">
+            <rect width="380" height="210" fill="#FFFBEB"></rect>
+            <rect x="14" y="10" width="352" height="24" rx="7" fill="#D97706"></rect>
+            <text x="190" y="26" text-anchor="middle" fill="#FFFFFF" font-size="11.2" font-weight="800">BẤM “CHUẨN BỊ XUẤT KHO” — ĐỢI TIẾNG PING!</text>
+
+            <!-- Phase A: Sub-cool & Cold fan OFF inside -->
+            <rect x="18" y="46" width="148" height="118" rx="10" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"></rect>
+            <text x="92" y="65" text-anchor="middle" fill="#0369A1" font-size="11" font-weight="800">BÊN TRONG KHOANG</text>
+            <text id="svgS3Boost" x="92" y="92" text-anchor="middle" fill="#0284C7" font-size="17" font-weight="900">10° &rarr; 9.0°C</text>
+            <text x="92" y="108" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">(Nhích lạnh dự trữ xong tắt sò)</text>
+            <rect x="30" y="122" width="124" height="28" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"></rect>
+            <text x="92" y="140" text-anchor="middle" fill="#991B1B" font-size="10.5" font-weight="800">QUẠT LẠNH 40mm: TẮT</text>
+
+            <!-- Phase B: Hot fan 100% outside + PING -->
+            <rect x="182" y="46" width="180" height="118" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"></rect>
+            <text x="272" y="65" text-anchor="middle" fill="#92400E" font-size="11" font-weight="800">MẶT NGOÀI (30–60s)</text>
+            <circle cx="222" cy="108" r="24" fill="#0F172A" stroke="#F59E0B" stroke-width="2"></circle>
+            <path d="M222 88 C231 92, 231 102, 222 102 C213 102, 213 92, 222 88 Z" fill="#FDE68A"></path>
+            <path d="M242 108 C238 117, 228 117, 228 108 C228 99, 238 99, 242 108 Z" fill="#FDE68A"></path>
+            <path d="M222 128 C213 124, 213 114, 222 114 C231 114, 231 124, 222 128 Z" fill="#FDE68A"></path>
+            <path d="M202 108 C206 99, 216 99, 216 108 C216 117, 206 117, 202 108 Z" fill="#FDE68A"></path>
+            <text x="306" y="96" text-anchor="middle" fill="#059669" font-size="13" font-weight="900">50° &searr; &le;40°C</text>
+            <text x="306" y="113" text-anchor="middle" fill="#475569" font-size="10" font-weight="700">Quạt nóng thổi 100%</text>
+            <rect x="256" y="124" width="94" height="28" rx="8" fill="#059669"></rect>
+            <text x="303" y="142" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="900">BÍP PING! ✓</text>
+
+            <text x="190" y="192" text-anchor="middle" fill="#92400E" font-size="11.5" font-weight="800">Triệt tiêu hoàn toàn hơi nóng dội ngược vào mẫu!</text>
+          </svg>
+        </div>
+        <div class="step-body">
+          <h3>Bấm “Chuẩn bị Xuất kho” &amp; Đợi tiếng PING</h3>
+          <ul class="step-list">
+            <li><span class="bullet-num">1</span><span>Khi <strong>vẫn cắm điện</strong>, bấm <strong>Chuẩn bị Xuất kho</strong> (trên thùng hoặc trên App).</span></li>
+            <li><span class="bullet-num">2</span><span>Thùng tự <strong>nhích lạnh xuống nhẹ (~0.8–1°C)</strong> dự trữ, rồi tắt sò + <strong>tắt quạt lạnh bên trong</strong>.</span></li>
+            <li><span class="bullet-num">3</span><span>Quạt hông thổi nguội mặt nóng trong <strong>30–60 giây</strong> (&le; 40°C) rồi phát tiếng <strong>PING</strong> báo sẵn sàng.</span></li>
+          </ul>
+        </div>
+        <div class="step-check">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          <span>Đạt khi thùng kêu PING! &amp; tự bung Mã QR chốt xuất</span>
+        </div>
+      </article>
+
+      <!-- STEP 4: FAST LOAD <10S + 2S OTP QR SCAN + UNPLUG XT60 -->
+      <article class="card step-card" data-shifts="KHO,GIAO">
+        <div class="step-top">
+          <span class="step-badge" style="background:#0891B2;">BƯỚC 4</span>
+          <span class="where-tag">Xuất phát rời Kho</span>
+        </div>
+        <div class="step-art">
+          <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Xếp mẫu dưới 10 giây, quét chốt QR OTP 2 giây và rút giắc XT60">
+            <rect width="380" height="210" fill="#ECFEFF"></rect>
+            <!-- Sub-step 1: Put sample <10s -->
+            <rect x="16" y="24" width="108" height="160" rx="10" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"></rect>
+            <circle cx="70" cy="58" r="20" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"></circle>
+            <text x="70" y="63" text-anchor="middle" fill="#DC2626" font-size="11.5" font-weight="900">&lt; 10s</text>
+            <text x="70" y="102" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">1. Bỏ mẫu</text>
+            <text id="svgS4Cargo" x="70" y="120" text-anchor="middle" fill="#475569" font-size="10.5">Đặt khay vắc-xin</text>
+            <rect x="28" y="140" width="84" height="26" rx="6" fill="#059669"></rect>
+            <text x="70" y="157" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800">ĐẬY KÍN NẮP</text>
+
+            <!-- Sub-step 2: 2s QR OTP Lock -->
+            <rect x="136" y="24" width="108" height="160" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></rect>
+            <rect x="162" y="42" width="56" height="56" rx="6" fill="#0F172A"></rect>
+            <rect x="170" y="50" width="14" height="14" fill="#FFFFFF"></rect>
+            <rect x="196" y="50" width="14" height="14" fill="#FFFFFF"></rect>
+            <rect x="170" y="76" width="14" height="14" fill="#FFFFFF"></rect>
+            <rect x="190" y="72" width="18" height="18" fill="#38BDF8"></rect>
+            <text x="190" y="118" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">2. Quét chốt QR</text>
+            <text x="190" y="134" text-anchor="middle" fill="#475569" font-size="10">Khóa seq + GPS</text>
+            <rect x="148" y="144" width="84" height="22" rx="6" fill="#E0F2FE"></rect>
+            <text x="190" y="159" text-anchor="middle" fill="#0369A1" font-size="10" font-weight="800">Chỉ tốn 2 giây</text>
+
+            <!-- Sub-step 3: Unplug XT60 -->
+            <rect x="256" y="24" width="108" height="160" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="2"></rect>
+            <rect x="284" y="54" width="52" height="28" rx="5" fill="#FACC15" stroke="#854D0E" stroke-width="2"></rect>
+            <text x="310" y="72" text-anchor="middle" fill="#78350F" font-size="11" font-weight="900">XT60</text>
+            <text x="310" y="108" text-anchor="middle" fill="#0F172A" font-size="11.5" font-weight="800">3. Rút giắc điện</text>
+            <text x="310" y="126" text-anchor="middle" fill="#475569" font-size="10">Tự đổi nền Pin</text>
+            <rect x="268" y="144" width="84" height="22" rx="6" fill="#EEF2FF"></rect>
+            <text x="310" y="159" text-anchor="middle" fill="#4338CA" font-size="10" font-weight="800">Lên đường &rarr;</text>
+          </svg>
+        </div>
+        <div class="step-body">
+          <h3>Xếp mẫu &lt; 10s, Quét chốt QR &amp; Rút dây</h3>
+          <ul class="step-list">
+            <li><span class="bullet-num">1</span><span id="step4Txt1">Nghe <strong>PING</strong>: mở nắp đặt khay vắc-xin vào giữa khoang, đóng chặt nắp trong <strong>&lt; 10 giây</strong>.</span></li>
+            <li><span class="bullet-num">2</span><span>Quét <strong>Mã QR OTP mới</strong> trên màn hình (2 giây) để chốt thời điểm đóng nắp, GPS &amp; mã ACK Máy chủ.</span></li>
+            <li><span class="bullet-num">3</span><span>Rút <strong>giắc vàng XT60</strong>: thùng xác nhận mất nguồn 12V thật và chuyển sang nền Pin.</span></li>
+          </ul>
+        </div>
+        <div class="step-check">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Đạt khi App báo “Đã xuất kho” &amp; Màn hình sang nền Pin</span>
+        </div>
+      </article>
+
+      <!-- STEP 5: TRANSIT ON GEL PACK + UPS BATTERY -->
+      <article class="card step-card" data-shifts="GIAO">
+        <div class="step-top">
+          <span class="step-badge" style="background:#4F46E5;">BƯỚC 5</span>
+          <span class="where-tag">Trên đường A &rarr; B</span>
+        </div>
+        <div class="step-art">
+          <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Di chuyển bằng Đá Gel và Pin UPS, ghi SHA-256 LittleFS và ưu tiên cảnh báo mở nắp">
+            <rect width="380" height="210" fill="#EEF2FF"></rect>
+            <path d="M 38 172 L 342 172" stroke="#818CF8" stroke-width="5" stroke-dasharray="9 7" stroke-linecap="round"></path>
+            <circle cx="38" cy="172" r="11" fill="#0284C7" stroke="#FFFFFF" stroke-width="2.5"></circle>
+            <text x="38" y="198" text-anchor="middle" fill="#1E3A8A" font-size="11" font-weight="800">KHO A</text>
+            <circle cx="342" cy="172" r="11" fill="#059669" stroke="#FFFFFF" stroke-width="2.5"></circle>
+            <text x="342" y="198" text-anchor="middle" fill="#065F46" font-size="11" font-weight="800">ĐIỂM B</text>
+
+            <!-- Cooler in transit -->
+            <path d="M 154 66 C 154 44, 226 44, 226 66" fill="none" stroke="#1E1B4B" stroke-width="8" stroke-linecap="round"></path>
+            <rect x="122" y="66" width="136" height="84" rx="12" fill="#0F172A" stroke="#4F46E5" stroke-width="2.5"></rect>
+            <text id="svgS5Temp" x="190" y="102" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="900">10.1°C</text>
+            <text x="190" y="121" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="800">ĐÁ GEL + PIN UPS • ẨN QR</text>
+            <text x="190" y="138" text-anchor="middle" fill="#A5B4FC" font-size="10" font-weight="700">Ghi SHA-256 vào LittleFS 10s/lần</text>
+
+            <!-- Top badges -->
+            <rect x="14" y="14" width="166" height="26" rx="13" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"></rect>
+            <text x="97" y="31" text-anchor="middle" fill="#312E81" font-size="10.8" font-weight="800">Mất Wi-Fi vẫn lưu 100%</text>
+            <rect x="196" y="14" width="170" height="26" rx="13" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"></rect>
+            <text x="281" y="31" text-anchor="middle" fill="#92400E" font-size="10.8" font-weight="800">Ưu tiên hú còi nếu hở nắp!</text>
+          </svg>
+        </div>
+        <div class="step-body">
+          <h3>Vận chuyển bằng Đá Gel &amp; Giám sát Pin UPS</h3>
+          <ul class="step-list">
+            <li><span class="bullet-num">1</span><span>Giữ thùng thẳng đứng; Đá Gel duy trì lạnh ổn định, màn hình tối giản <strong>ẩn QR</strong> để tiết kiệm pin.</span></li>
+            <li><span class="bullet-num">2</span><span>Dù mất sóng Wi-Fi suốt đường đi, mọi mẫu đo &amp; mở nắp đều nối băm <strong>SHA-256</strong> lưu vào bộ nhớ trong.</span></li>
+            <li><span class="bullet-num">3</span><span>Nếu nghe <strong>Bíp... Bíp...</strong> vàng dọc đường: kiểm tra <strong>ấn khít lại nắp thùng</strong> ngay lập tức.</span></li>
+          </ul>
+        </div>
+        <div class="step-check">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Đạt khi nắp kín suốt chặng • Không mất 1 bản ghi nào</span>
+        </div>
+      </article>
+
+      <!-- STEP 6: DESTINATION QR -> CONFIG WIFI -> SAVE & SYNC ACK -> VERIFY BLOCKCHAIN -->
+      <article class="card step-card" data-shifts="NHAN">
+        <div class="step-top">
+          <span class="step-badge" style="background:#059669;">BƯỚC 6</span>
+          <span class="where-tag">Tại Điểm nhận</span>
+        </div>
+        <div class="step-art">
+          <svg viewBox="0 0 380 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bấm gọi QR OTP, vào trang Config lưu Wi-Fi để đồng bộ Server rồi xác thực Blockchain Xanh">
+            <rect width="380" height="210" fill="#ECFDF5"></rect>
+            <!-- Step A: Press button for OTP QR -->
+            <rect x="14" y="40" width="96" height="130" rx="10" fill="#1E293B"></rect>
+            <rect x="26" y="52" width="72" height="72" rx="6" fill="#FFFFFF"></rect>
+            <rect x="34" y="60" width="16" height="16" fill="#0F172A"></rect>
+            <rect x="74" y="60" width="16" height="16" fill="#0F172A"></rect>
+            <rect x="34" y="100" width="16" height="16" fill="#0F172A"></rect>
+            <rect x="56" y="82" width="26" height="26" fill="#059669"></rect>
+            <text x="62" y="142" text-anchor="middle" fill="#6EE7B7" font-size="10" font-weight="800">1. Bấm gọi QR</text>
+            <text x="62" y="156" text-anchor="middle" fill="#94A3B8" font-size="9.5">(Hiệu lực 60s)</text>
+
+            <!-- Arrow 1 -->
+            <path d="M 114 105 L 136 105" stroke="#059669" stroke-width="3"></path>
+            <polygon points="140,105 132,100 132,110" fill="#059669"></polygon>
+
+            <!-- Step B: Config Wi-Fi -> Save -> Sync -->
+            <rect x="142" y="40" width="104" height="130" rx="10" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"></rect>
+            <text x="194" y="62" text-anchor="middle" fill="#0369A1" font-size="10.5" font-weight="800">2. Trang Config</text>
+            <rect x="154" y="72" width="80" height="22" rx="4" fill="#F1F5F9"></rect>
+            <text x="194" y="87" text-anchor="middle" fill="#334155" font-size="9.5" font-weight="700">Nhập Wi-Fi mới</text>
+            <rect x="154" y="102" width="80" height="24" rx="6" fill="#0284C7"></rect>
+            <text x="194" y="118" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="800">NHẤN LƯU &rarr;</text>
+            <text x="194" y="148" text-anchor="middle" fill="#059669" font-size="9.5" font-weight="800">Đẩy bù 100% log</text>
+            <text x="194" y="161" text-anchor="middle" fill="#475569" font-size="9">Lấy mã ACK Server</text>
+
+            <!-- Arrow 2 -->
+            <path d="M 250 105 L 270 105" stroke="#059669" stroke-width="3"></path>
+            <polygon points="274,105 266,100 266,110" fill="#059669"></polygon>
+
+            <!-- Step C: Confirm & Green Blockchain Shield -->
+            <rect x="276" y="26" width="92" height="158" rx="14" fill="#0F172A"></rect>
+            <rect x="282" y="36" width="80" height="138" rx="8" fill="#FFFFFF"></rect>
+            <path d="M322 48 L344 56 L344 74 C344 88, 334 97, 322 102 C310 97, 300 88, 300 74 L300 56 Z" fill="#059669"></path>
+            <polyline points="312 74 319 81 333 66" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"></polyline>
+            <text x="322" y="122" text-anchor="middle" fill="#065F46" font-size="12.5" font-weight="900">HỢP LỆ ✓</text>
+            <text x="322" y="138" text-anchor="middle" fill="#475569" font-size="9.5">Khớp Blockchain</text>
+            <rect x="290" y="146" width="64" height="20" rx="5" fill="#059669"></rect>
+            <text x="322" y="159" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800">KÝ NHẬN</text>
+          </svg>
+        </div>
+        <div class="step-body">
+          <h3>Quét QR Config &rarr; Đồng bộ &rarr; Xác nhận Đơn</h3>
+          <ul class="step-list">
+            <li><span class="bullet-num">1</span><span>Nhấn nút trên thùng tạo <strong>Mã QR OTP mới</strong> rồi dùng điện thoại quét.</span></li>
+            <li><span class="bullet-num">2</span><span>Nếu thùng quên Wi-Fi: vào <strong>Trang Config</strong> nhập Wi-Fi điểm nhận &rarr; nhấn <strong>LƯU</strong> để thùng đẩy đủ 100% log lên Server &amp; lấy mã xác nhận.</span></li>
+            <li><span class="bullet-num">3</span><span id="step6Txt3">Tự chuyển sang <strong>Trang Xác nhận</strong>: bấm kiểm định thấy <strong>XANH LÁ (HỢP LỆ)</strong> và nhiệt chuẩn 10°C mới ký nhận.</span></li>
+          </ul>
+        </div>
+        <div class="step-check">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+          <span>Hoàn tất khi báo HỢP LỆ • Nếu ĐỎ: từ chối &amp; lập biên bản!</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- PART 3: OTP QR & SERVER-ACK FLOW EXPLAINER -->
+    <div class="sec-head">
+      <h2>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+        Cơ Chế Mã QR Phiên (OTP 30–60 Giây) &amp; Mở Khóa Trang Xác Nhận
+      </h2>
+      <p>Mã QR không hiện cố định như tem dán — chỉ sinh theo phiên kèm định danh chip ESP32-S3 và chứng nhận đồng bộ Máy chủ</p>
+    </div>
+
+    <section class="card qr-flow-card">
+      <div class="qr-flow-grid">
+        <div class="qr-node">
+          <div class="qr-node-head"><span class="qr-step-pill">1. GỌI MÃ</span> Nhấn nút tạo QR phiên</div>
+          <p>ESP32-S3 sinh mã QR mới gắn <strong>Device ID</strong> + giao thức kết nối. Mã tự động hết hạn hoặc đổi mới sau <strong>30–60 giây</strong>.</p>
+        </div>
+        <div class="qr-node">
+          <div class="qr-node-head"><span class="qr-step-pill" style="background:#0284C7;">2. CONFIG</span> Quét vào Trang Config</div>
+          <p>Nếu thùng chưa có Wi-Fi điểm cuối, quét QR kết nối thẳng vào thùng để nhập Wi-Fi tại chỗ (hoặc chỉnh tham số ở bước Setup sớm).</p>
+        </div>
+        <div class="qr-node">
+          <div class="qr-node-head"><span class="qr-step-pill" style="background:#4F46E5;">3. LƯU &amp; ĐỒNG BỘ</span> Lấy mã ACK Máy chủ</div>
+          <p>Nhấn <strong>LƯU</strong> &rarr; thùng nối Wi-Fi, đẩy sạch 100% lịch sử <strong>SHA-256</strong> từ bộ nhớ LittleFS lên Server và nhận về <strong>Mã xác nhận Server</strong>.</p>
+        </div>
+        <div class="qr-node">
+          <div class="qr-node-head"><span class="qr-step-pill" style="background:#059669;">4. XÁC NHẬN</span> Mở trang Chốt đơn</div>
+          <p>Chỉ khi Server xác nhận đã nhận đủ dữ liệu, điện thoại mới mở <strong>Trang Xác nhận Đơn hàng (GPS)</strong> &amp; đối chiếu <strong>Blockchain</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART 4: SIGNALS & DO / DONT -->
+    <div class="sec-head">
+      <h2>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+        Bảng Tra Cứu Nhanh Tín Hiệu Đèn – Còi &amp; Quy Tắc Vận Hành
+      </h2>
+      <p>Cảnh báo hở nắp và lệch nhiệt độ luôn được ưu tiên cao hơn trạng thái chạy Pin trên suốt hành trình</p>
+    </div>
+
+    <section class="bottom-grid">
+      <div class="card signals-card">
+        <h3 style="margin:0;font-size:15px;font-weight:800;">4 Tín Hiệu Phản Hồi Tại Thùng Lạnh</h3>
+        <div class="signal-list">
+          <div class="signal-item sig-g">
+            <svg width="82" height="32" viewBox="0 0 82 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="15" cy="16" r="9" fill="#059669"></circle>
+              <path d="M34 16 L40 9 L46 23 L52 16 L74 16" fill="none" stroke="#059669" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <div>
+              <strong>Đèn Xanh lá + Vạch “ĐÃ ĐÁP ỨNG”</strong>
+              <span>Đã nhận Đá Gel, nhiệt độ khoang đã ổn định đúng mức đặt — sẵn sàng bấm Chuẩn bị xuất kho.</span>
+            </div>
+          </div>
+
+          <div class="signal-item sig-b">
+            <svg width="82" height="32" viewBox="0 0 82 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="15" cy="16" r="9" fill="#0284C7"></circle>
+              <path d="M34 20 Q44 6 54 20 Q64 6 74 20" fill="none" stroke="#0284C7" stroke-width="2.8" stroke-linecap="round"></path>
+            </svg>
+            <div>
+              <strong>Màn hình Xanh dương &rarr; Tiếng còi “PING!”</strong>
+              <span>Quạt nóng đã thổi nguội xong mặt ngoài (&le; 40°C), quạt lạnh trong đã tắt — <strong>Mở nắp cho mẫu vào &amp; quét QR chốt xuất!</strong></span>
+            </div>
+          </div>
+
+          <div class="signal-item sig-a">
+            <svg width="82" height="32" viewBox="0 0 82 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="15" cy="16" r="9" fill="#D97706"></circle>
+              <path d="M32 16 L37 9 L42 23 L47 16 M56 16 L61 9 L66 23 L71 16" fill="none" stroke="#D97706" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <div>
+              <strong>Viền Vàng chớp + Bíp... Bíp... cách nhịp (Kể cả khi chạy Pin)</strong>
+              <span>Nắp hở quá 10 giây hoặc nhiệt độ mẫu vượt ngưỡng cho phép &rarr; <strong>Dừng lại ấn chặt khít nắp ngay!</strong></span>
+            </div>
+          </div>
+
+          <div class="signal-item sig-r">
+            <svg width="82" height="32" viewBox="0 0 82 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="15" cy="16" r="9" fill="#DC2626"></circle>
+              <path d="M30 22 L35 8 L40 22 M46 22 L51 8 L56 22 M62 22 L67 8 L72 22" fill="none" stroke="#DC2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <div>
+              <strong>Đỏ toàn màn hình + 3 tiếng hú liên hồi (Fail-Safe)</strong>
+              <span>Mặt nóng quá nhiệt (&ge; 65°C) hoặc lỗi cảm biến (đã tự khóa cứng sò &amp; tạo ẩm) &rarr; <strong>Bỏ vật che quạt hông &amp; báo kỹ thuật!</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dodont-grid">
+        <div class="do-card">
+          <h3>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            BẮT BUỘC LÀM ĐÚNG
+          </h3>
+          <ul class="dd-list">
+            <li><strong>1.</strong> Luôn đặt <strong>Đá Gel tích lạnh</strong> vào khoang ở Bước 1 để thùng mở khóa làm lạnh và giữ nhiệt lúc rút điện.</li>
+            <li><strong>2.</strong> Quét QR <strong>Setup đơn sớm ở Bước 2</strong> (chọn <code>RH = OFF</code> khi chở vắc-xin).</li>
+            <li><strong>3.</strong> Bấm <strong>Chuẩn bị xuất kho</strong>, đợi quạt nóng thổi nguội kêu <strong>PING</strong> rồi mới bỏ mẫu và rút dây.</li>
+            <li><strong>4.</strong> Ở điểm nhận: lưu Config Wi-Fi để thùng đồng bộ đủ dữ liệu, báo <strong>HỢP LỆ (Xanh)</strong> mới ký nhận.</li>
+          </ul>
+        </div>
+        <div class="dont-card">
+          <h3>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            TUYỆT ĐỐI NGHIÊM CẤM
+          </h3>
+          <ul class="dd-list">
+            <li><strong>1.</strong> Bật phun sương bù ẩm khi đang bảo quản <strong>vắc-xin, túi máu hoặc mẫu y tế kín</strong>.</li>
+            <li><strong>2.</strong> Giật rút giắc <code>XT60</code> đột ngột khi chưa bấm Chuẩn bị xuất kho (làm nhiệt 50°C mặt nóng thấm ngược vào mẫu).</li>
+            <li><strong>3.</strong> Chụp ảnh mã QR cũ để quét lại sau (mã QR OTP tự hết hạn sau 30–60 giây).</li>
+            <li><strong>4.</strong> Để thùng sát tường hoặc che bít cửa gió quạt tản nhiệt 90mm bên hông.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Infographic Quy trình Vận hành Chuẩn v2.0 — Thùng lạnh thông minh BOX_N32_01 (Nhóm 32 • Đồ án 1 • ĐH Giao thông Vận tải TP.HCM)</span>
+      <span>Đồng bộ 100% theo tài liệu NGUYEN_LY_HOAT_DONG.md • Hỗ trợ in Poster khổ A3 / A4 rõ nét.</span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      // 1. Cargo Profile Switcher (Medical RH=OFF vs Bio/Agri RH=65%)
+      const btnMed = document.getElementById("btnMed");
+      const btnBio = document.getElementById("btnBio");
+
+      function setCargoProfile(mode) {
+        const isMed = mode === "MEDICAL";
+        btnMed.classList.toggle("active-med", isMed);
+        btnBio.classList.toggle("active-bio", !isMed);
+
+        document.getElementById("svgS2Ready").textContent = isMed
+          ? "10.0°C • ĐÃ ĐÁP ỨNG"
+          : "15.0°C • 65% ẨM OK";
+        document.getElementById("svgS2Cfg1").textContent = isMed
+          ? "• Nhiệt đặt: 10.0°C"
+          : "• Nhiệt đặt: 15.0°C";
+        document.getElementById("svgS2Cfg2").textContent = isMed
+          ? "• Độ ẩm: OFF (Khô)"
+          : "• Độ ẩm: 65% (Burst)";
+        document.getElementById("step2Txt2").innerHTML = isMed
+          ? 'Chọn chế độ <strong>10.0°C • RH = OFF (Tắt phun sương)</strong>, kiểm tra Wi-Fi, nhập lô hàng rồi nhấn <strong>Lưu Setup</strong>.'
+          : 'Chọn chế độ <strong>15.0°C • RH = 65% (Bật phun sương Burst)</strong>, kiểm tra Wi-Fi, nhập lô hàng rồi nhấn <strong>Lưu Setup</strong>.';
+        document.getElementById("step2Check").textContent = isMed
+          ? "Đạt khi App báo “Đã lưu Setup” & Thùng sáng Xanh 10.0°C (Khô)"
+          : "Đạt khi App báo “Đã lưu Setup” & Thùng sáng Xanh 15.0°C • 65%";
+
+        document.getElementById("svgS3Boost").innerHTML = isMed
+          ? "10° &rarr; 9.0°C"
+          : "15° &rarr; 14.0°C";
+        document.getElementById("svgS4Cargo").textContent = isMed
+          ? "Đặt khay vắc-xin"
+          : "Đặt dược liệu tươi";
+        document.getElementById("step4Txt1").innerHTML = isMed
+          ? 'Nghe <strong>PING</strong>: mở nắp đặt khay vắc-xin / mẫu kín vào giữa khoang, đóng chặt nắp trong <strong>&lt; 10 giây</strong>.'
+          : 'Nghe <strong>PING</strong>: mở nắp đặt khay dược liệu tươi / mẫu cấy vào giữa khoang, đóng chặt nắp trong <strong>&lt; 10 giây</strong>.';
+        document.getElementById("svgS5Temp").textContent = isMed ? "10.1°C" : "15.1°C";
+        document.getElementById("step6Txt3").innerHTML = isMed
+          ? 'Tự chuyển sang <strong>Trang Xác nhận</strong>: bấm kiểm định thấy <strong>XANH LÁ (HỢP LỆ)</strong> và nhiệt chuẩn ~10°C mới ký nhận.'
+          : 'Tự chuyển sang <strong>Trang Xác nhận</strong>: bấm kiểm định thấy <strong>XANH LÁ (HỢP LỆ)</strong> và nhiệt/ẩm chuẩn ~15°C • 65% mới ký nhận.';
+      }
+
+      btnMed.addEventListener("click", () => setCargoProfile("MEDICAL"));
+      btnBio.addEventListener("click", () => setCargoProfile("BIO_AGRI"));
+
+      // 2. Interactive 5 TFT Screen Modes Preview
+      const tftViews = {
+        AC: {
+          id: "tftSvgAC",
+          title: "1. Màn hình Mặc định khi Cắm nguồn 12V:",
+          desc: "Chỉ kích hoạt khi GPIO xác nhận có nguồn 12V thật. Không hiện mã QR để số nhiệt độ, trạng thái Đá Gel và tiến độ làm lạnh hiển thị lớn, thoáng, dễ nhìn từ xa."
+        },
+        PIN: {
+          id: "tftSvgPIN",
+          title: "2. Màn hình Mặc định khi Chạy Pin UPS (Di chuyển):",
+          desc: "Tự đổi hình nền tối giản & hạ đèn nền (15–30%) khi xác nhận rút nguồn 12V thật. Ẩn QR, chỉ hiện số nhiệt độ cực lớn, trạng thái nắp đóng kín, % pin và số bản ghi LittleFS."
+        },
+        MENU: {
+          id: "tftSvgMENU",
+          title: "3. Menu Cài đặt tại chỗ (Có nấc RH_set = OFF cho Y tế):",
+          desc: "Nhấn MODE để chỉnh T_set, chọn RH_set = OFF (0.00 — khóa phun sương & tắt cảnh báo lệch ẩm khi chở vắc-xin) hoặc 40..80%, và đổi PID / Hysteresis."
+        },
+        QR: {
+          id: "tftSvgQR",
+          title: "4. Phiên Mã QR Động kiểu OTP (Đếm ngược 30–60 giây):",
+          desc: "Chỉ sinh mã mới khi nhấn nút gọi QR hoặc lúc PING xuất kho. Nhúng Device ID, giao thức kết nối và mã xác nhận Server; hết 60 giây mã tự hủy về màn hình chính."
+        },
+        ALARM: {
+          id: "tftSvgALARM",
+          title: "5. Màn hình Sự kiện & Cảnh báo Đè Ưu Tiên:",
+          desc: "Đè thẳng lên cả màn hình chạy Pin khi hở nắp > 10s, lệch nhiệt độ mẫu (viền Vàng + còi bíp), tiến trình thổi nguội (Xanh dương) hoặc ngắt khẩn cấp Fail-Safe (Đỏ toàn màn hình)."
+        }
+      };
+
+      const tftDescEl = document.getElementById("tftDesc");
+      document.querySelectorAll("[data-tft]").forEach(tab => {
+        tab.addEventListener("click", () => {
+          const key = tab.dataset.tft;
+          document.querySelectorAll("[data-tft]").forEach(t => t.classList.toggle("active", t === tab));
+          Object.keys(tftViews).forEach(k => {
+            document.getElementById(tftViews[k].id).style.display = k === key ? "block" : "none";
+          });
+          tftDescEl.innerHTML = "<strong>" + tftViews[key].title + "</strong> " + tftViews[key].desc;
+        });
+      });
+
+      // 3. Shift Role Filter
+      document.querySelectorAll("[data-shift]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const shift = btn.dataset.shift;
+          document.querySelectorAll("[data-shift]").forEach(b => b.classList.toggle("active", b === btn));
+          document.querySelectorAll(".step-card").forEach(card => {
+            const list = (card.dataset.shifts || "").split(",");
+            card.classList.toggle("dimmed", shift !== "ALL" && !list.includes(shift));
+          });
+        });
+      });
+
+      // 4. Light / Dark Mode & Print
+      const root = document.documentElement;
+      const themeBtn = document.getElementById("themeBtn");
+      const themeLabel = document.getElementById("themeLabel");
+      function applyTheme(t) {
+        root.setAttribute("data-theme", t);
+        themeLabel.textContent = t === "dark" ? "Chế độ Sáng" : "Chế độ Tối";
+        try { localStorage.setItem("coldbox_infographic_theme", t); } catch (_) {}
+      }
+      try {
+        const saved = localStorage.getItem("coldbox_infographic_theme");
+        if (saved === "dark" || saved === "light") applyTheme(saved);
+      } catch (_) {}
+      themeBtn.addEventListener("click", () => applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark"));
+      document.getElementById("printBtn").addEventListener("click", () => window.print());
+    })();
+  </script>
+</body>
+</html>

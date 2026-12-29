@@ -1,2 +1,87 @@
-# Local invoices / personal receipts
+# =====================================================================
+# 1. BẢO MẬT — TUYỆT ĐỐI KHÔNG COMMIT KEY VÍ BLOCKCHAIN, BIẾN MÔI TRƯỜNG
+# =====================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*secret*.json
+*wallet*.json
+*credentials*.json
+
+# Hóa đơn cá nhân / chứng từ nội bộ
 hoa_don/
+
+# =====================================================================
+# 2. NODE.JS / WEB / BACKEND / FRONTEND / BLOCKCHAIN (Hardhat/Foundry)
+# =====================================================================
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.vite/
+.turbo/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dữ liệu runtime giả lập & database cục bộ
+.sim_storage/
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Hardhat / Solidity build cache
+cache/
+artifacts/
+typechain-types/
+
+# =====================================================================
+# 3. EMBEDDED FIRMWARE (PlatformIO / Arduino / ESP-IDF)
+# =====================================================================
+.pio/
+.arduino15/
+sdkconfig.old
+managed_components/
+
+# =====================================================================
+# 4. FLUTTER / ANDROID (Phase 2 Mobile App)
+# =====================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.apk
+*.aab
+
+# =====================================================================
+# 5. PCB / CAD TEMP FILES (Giữ lại file thiết kế gốc & Gerber xuất xưởng)
+# =====================================================================
+History/
+__Previews/
+*.bak
+*-bak/
+fp-info-cache
+
+# =====================================================================
+# 6. HỆ ĐIỀU HÀNH, IDE & FILE TẠM OFFICE
+# =====================================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+*.swp
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
